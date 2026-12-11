@@ -1,0 +1,116 @@
+/* IRL PDF style. {{FONTS}}, {{HEADER_RIGHT}} and {{FOOTER_LEFT}} are filled in by tools/build_pdfs.py. */
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 100 900;
+  src: url("{{FONTS}}/inter-latin-wght-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 100 900;
+  src: url("{{FONTS}}/inter-latin-ext-wght-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: "Inter"; font-style: italic; font-weight: 100 900;
+  src: url("{{FONTS}}/inter-latin-wght-italic.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: "Inter"; font-style: italic; font-weight: 100 900;
+  src: url("{{FONTS}}/inter-latin-ext-wght-italic.woff2") format("woff2");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: "JetBrains Mono"; font-weight: 400;
+  src: url("{{FONTS}}/jetbrains-mono-latin-400-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: "JetBrains Mono"; font-weight: 400;
+  src: url("{{FONTS}}/jetbrains-mono-latin-ext-400-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+A720-A7FF; }
+
+:root { --ink: #1c2a31; --muted: #5d6c73; --dark: #14232b; --lime: #b9f478; --green: #3f7a2a;
+        --blue: #7faee6; --violet: #b5a1ec; --card: #eef5ea; --line: #d5e2d0; }
+
+@page {
+  size: A4; margin: 20mm 18mm 18mm 18mm;
+  @top-left { content: "IRL / INDEPENDENT AI REVIEW LOOP"; font: 600 7pt "Inter"; color: #3f7a2a; letter-spacing: .04em; }
+  @top-right { content: "{{HEADER_RIGHT}}"; font: 500 7pt "Inter"; color: #5d6c73; letter-spacing: .04em; }
+  @bottom-left { content: "{{FOOTER_LEFT}}"; font: 500 6.5pt "Inter"; color: #5d6c73; letter-spacing: .04em; }
+  @bottom-right { content: counter(page, decimal-leading-zero) " / " counter(pages, decimal-leading-zero); font: 600 7pt "Inter"; color: #5d6c73; }
+}
+@page :first {
+  margin: 0;
+  @top-left { content: none; } @top-right { content: none; }
+  @bottom-left { content: none; } @bottom-right { content: none; }
+}
+
+* { box-sizing: border-box; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { margin: 0; font-family: "Inter", sans-serif; font-size: 9.6pt; line-height: 1.5; color: var(--ink);
+       font-feature-settings: "cv11" 1; hyphens: manual; }
+code { font-variant-ligatures: none; font-feature-settings: "calt" 0, "liga" 0; font-family: "JetBrains Mono", monospace; font-size: .9em; background: #e4ede0; padding: 0 .25em; border-radius: 3px; }
+strong { font-weight: 700; }
+
+/* cover */
+.cover { width: 210mm; height: 297mm; background: var(--dark); color: #fff; padding: 22mm 20mm 18mm;
+         display: flex; flex-direction: column; break-after: page; position: relative; }
+.cover .brand { font-weight: 700; font-size: 8.5pt; letter-spacing: .06em; color: var(--lime);
+                padding-bottom: 6mm; border-bottom: 1px solid #2f4450; }
+.cover .kicker { margin-top: 16mm; font-weight: 700; font-size: 8.5pt; letter-spacing: .08em; color: var(--lime); }
+.cover h1 { font-size: 30pt; line-height: 1.12; font-weight: 800; margin: 6mm 0 6mm; letter-spacing: -.01em; }
+.cover .subtitle { font-size: 11.5pt; color: #c9d4da; max-width: 150mm; margin: 0; }
+.cover .chips { display: flex; gap: 2.5mm; margin-top: 14mm; }
+.cover .chip { flex: 1; border: 1px solid #3a5260; background: #1b2e38; border-radius: 3mm; padding: 3mm 3mm 3.5mm;
+               font-weight: 700; font-size: 7.4pt; letter-spacing: .03em; }
+.cover .chip span { display: block; color: var(--lime); font-size: 7pt; margin-bottom: 1.5mm; }
+.cover .chip:last-child { border-color: var(--lime); }
+.cover .slogan { margin-top: 14mm; color: var(--lime); font-weight: 700; font-size: 13pt; line-height: 1.4; }
+.cover .coverfoot { margin-top: auto; font-size: 7.8pt; color: #c9d4da; letter-spacing: .04em; }
+.cover .coverfoot strong { color: #fff; }
+
+/* article */
+main h2 { font-size: 19pt; line-height: 1.2; font-weight: 800; margin: 0 0 4mm; color: var(--ink); letter-spacing: -.01em; }
+main h2:not(:first-child) { margin-top: 9mm; }
+main h3 { font-size: 11.5pt; font-weight: 750; margin: 6mm 0 2mm; }
+main h4 { font-size: 9pt; margin: 4mm 0 1mm; }
+main p { margin: 0 0 3mm; }
+p.caption { font-size: 7.8pt; color: var(--muted); }
+.card { background: var(--card); border-left: 3px solid var(--green); border-radius: 2mm; padding: 3mm 4mm; margin: 0 0 3mm;
+        break-inside: avoid; }
+.card p { margin: 0; }
+.card strong { color: var(--green); }
+.pagebreak { break-after: page; }
+figure { margin: 4mm 0 2mm; break-inside: avoid; }
+figure svg { width: 100%; height: auto; display: block; }
+table { width: 100%; border-collapse: separate; border-spacing: 2mm 0; margin: 2mm -2mm 4mm; break-inside: avoid; }
+th { text-align: left; font-size: 7.5pt; letter-spacing: .06em; text-transform: uppercase; color: var(--green);
+     background: var(--card); padding: 2.5mm 3.5mm 1mm; border-radius: 2mm 2mm 0 0; }
+td { background: var(--card); padding: 1mm 3.5mm 2.5mm; vertical-align: top; }
+tbody tr:last-child td { border-radius: 0 0 2mm 2mm; font-size: 8.4pt; }
+tbody tr:first-child td code { font-size: 13pt; background: none; padding: 0; }
+ul, ol { margin: 0 0 3mm; padding-left: 5mm; }
+li { margin-bottom: 1mm; }
+
+/* prompts */
+.prompt { break-before: page; }
+.prompt .label { font-weight: 700; font-size: 8pt; letter-spacing: .08em; color: var(--green); margin-bottom: 2mm; }
+.prompt h2 { margin-top: 0 !important; }
+.prompt .meta { font-size: 8.4pt; color: var(--muted); margin-bottom: 4mm; }
+.promptbox { background: var(--card); border: 1px solid var(--line); border-radius: 2.5mm; padding: 5mm 6mm 3mm;
+             font-size: 8.9pt; line-height: 1.5; }
+.promptbox h2 { font-size: 8pt !important; font-weight: 800; letter-spacing: .07em; text-transform: uppercase;
+                color: var(--green); margin: 3.5mm 0 1mm !important; }
+.promptbox p { margin: 0 0 2.6mm; }
+.prompt .source { font-size: 7.6pt; color: var(--muted); margin-top: 3mm; }
+
+/* checklist */
+.checklist { background: #fff; border: 1px solid var(--line); border-radius: 2.5mm; padding: 4mm 5mm 2mm; margin: 4mm 0;
+             break-inside: avoid; }
+.checklist h1 { font-size: 11.5pt; font-weight: 750; margin: 0 0 2.5mm; }
+.checklist ul { list-style: none; padding-left: 0; }
+.checklist li.check { position: relative; padding-left: 6mm; font-size: 8.8pt; }
+.checklist li.check::before { content: ""; position: absolute; left: 0; top: .9mm; width: 3mm; height: 3mm;
+                              border: 1.2px solid var(--green); border-radius: .6mm; }
+.checklist p { font-size: 8.4pt; color: var(--muted); margin-bottom: 2mm; }
+
+/* final slogan + colophon */
+main > p:last-of-type strong { color: var(--ink); }
+.colophon { margin-top: 8mm; background: var(--dark); color: #dbe4e8; border-radius: 2.5mm; padding: 5mm 6mm 3mm;
+            font-size: 8pt; break-inside: avoid; }
+.colophon h3 { color: var(--lime); margin: 0 0 2mm; font-size: 9pt; }
+.colophon code { background: #22363f; color: #e8f5dc; }
+.colophon .digest { color: #9fb0b8; }
+
+/* inline diagrams use the bundled font instead of a system Arial */
+figure svg g, figure svg text { font-family: "Inter", sans-serif !important; }
+h1, h2, h3, h4 { break-after: avoid; page-break-after: avoid; }

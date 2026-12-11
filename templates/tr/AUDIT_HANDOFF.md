@@ -1,0 +1,18 @@
+# Denetim hazırlığı
+- Proje / sahip:
+- Tam SHA veya snapshot hash:
+- Dal / çalışma ağacı / yeniden üretim:
+- Kapsam / kapsam dışı:
+- Ürün amacı / gereksinimler (kaynak) / beklenen davranış:
+- Geliştirici varsayımları (gereksinimlerden ayrı):
+- Önerilen kabul kriterleri / insan onaylı zorunlu kriterler (kimlik):
+- Mimari / modüller / kritik mantık / veri akışı:
+- Bağımlılıklar / ortam / sürümler:
+- Kimlik doğrulama / yetki / depolama:
+- Güven sınırları / gizlilik:
+- İzinli işlemler / test verisi / ağ politikası:
+- Test konumları / önkoşullar / bilinen yan etkiler:
+- Test komutları, gerçek sonuçlar ve çalıştırılmayanlar:
+- Bilinen hatalar / eksik özellikler / açık varsayımlar / bilinmeyenler:
+- Engeller / handoff hazırlanırken değişen dosyalar:
+- Hazırlayan / tarih:

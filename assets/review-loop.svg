@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 650" role="img">
+<title>Independent AI Review Loop: prepare, audit, remediate, verify, human decision; open findings return to remediation</title>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#a9e88a"/></marker></defs>
+<rect width="1000" height="650" rx="28" fill="#14232b"/>
+<g font-family="Arial, sans-serif"><text x="55" y="55" font-size="19" font-weight="bold" fill="#b9f478">IRL / INDEPENDENT AI REVIEW LOOP</text>
+<rect x="55" y="86" width="700" height="80" rx="14" fill="#20323c" stroke="#7faee6" stroke-width="2"/>
+<text x="82" y="120" fill="#7faee6" font-weight="bold" font-size="24">01 — PREPARE</text>
+<text x="82" y="145" fill="#e2e9ed" font-size="18">Developer · Freeze baseline</text>
+<path d="M405 167V187" stroke="#a9e88a" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="55" y="190" width="700" height="80" rx="14" fill="#20323c" stroke="#b5a1ec" stroke-width="2"/>
+<text x="82" y="224" fill="#b5a1ec" font-weight="bold" font-size="24">02 — AUDIT</text>
+<text x="82" y="249" fill="#e2e9ed" font-size="18">Reviewer · Evidence &amp; findings</text>
+<path d="M405 271V291" stroke="#a9e88a" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="55" y="294" width="700" height="80" rx="14" fill="#20323c" stroke="#7faee6" stroke-width="2"/>
+<text x="82" y="328" fill="#7faee6" font-weight="bold" font-size="24">03 — REMEDIATE</text>
+<text x="82" y="353" fill="#e2e9ed" font-size="18">Developer · Fix &amp; test</text>
+<path d="M405 375V395" stroke="#a9e88a" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="55" y="398" width="700" height="80" rx="14" fill="#20323c" stroke="#b5a1ec" stroke-width="2"/>
+<text x="82" y="432" fill="#b5a1ec" font-weight="bold" font-size="24">04 — VERIFY</text>
+<text x="82" y="457" fill="#e2e9ed" font-size="18">Reviewer · Verify &amp; check regressions</text>
+<path d="M405 479V499" stroke="#a9e88a" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="55" y="502" width="700" height="80" rx="14" fill="#20323c" stroke="#b9f478" stroke-width="2"/>
+<text x="82" y="536" fill="#b9f478" font-weight="bold" font-size="24">05 — HUMAN DECISION</text>
+<text x="82" y="561" fill="#e2e9ed" font-size="18">Owner · Approve / reject / defer</text>
+<path d="M755 438H892V334H764" fill="none" stroke="#a9e88a" stroke-width="3" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
+<text x="825" y="389" fill="#e2e9ed" font-size="14" text-anchor="middle">Open findings</text>
+<text x="55" y="626" fill="#b9f478" font-size="16">AI writes. AI reviews. Evidence informs. Humans approve.</text></g></svg>

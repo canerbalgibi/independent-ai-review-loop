@@ -1,0 +1,18 @@
+# Audit handoff
+- Project / owner:
+- Baseline full SHA or snapshot hash:
+- Branch / worktree status / reproduction:
+- Scope / exclusions:
+- Product goals / requirements (source) / expected behavior:
+- Developer assumptions (kept separate from requirements):
+- Proposed acceptance criteria / human-confirmed mandatory criteria (IDs):
+- Architecture / modules / critical logic / data flows:
+- Dependencies / environment / versions:
+- Authentication / authorization / storage:
+- Trust boundaries / privacy:
+- Authorized operations / test fixtures / network policy:
+- Test locations / prerequisites / known side effects:
+- Test commands and observed results vs unrun checks:
+- Known defects / incomplete features / unresolved assumptions / unknowns:
+- Blockers / files changed while preparing this handoff:
+- Handoff author / date:
